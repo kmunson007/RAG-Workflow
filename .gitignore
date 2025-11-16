@@ -1,0 +1,17 @@
+# Virtual envs
+.venv/
+venv/
+
+# Python junk
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Local data / artifacts
+vectorstore/
+*.log
+
+# Secrets
+.env
+
